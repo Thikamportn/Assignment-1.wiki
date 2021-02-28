@@ -37,11 +37,11 @@ http://programminghunter.blogspot.com/2015/10/set-java-home-path-in-window-10.ht
 10. กด Finish<br>
 ![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/10.PNG)<br>
 
-11. หน้าเว็บจะเป็นดังรูปนี้ จากนั้นก็ทำการ path (สีแดง) ไปยัง password เพื่อดำเนินการต่อไป <br>
-![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/11.PNG)<br>
+11. หน้าเว็บจะเป็นดังรูปนี้ จากนั้นก็ทำการ path (สีแดง) ไปยัง password เพื่อดำเนินการต่อไป
+![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/11.PNG)
 
-12. เมื่อได้ password แล้วก็ทำการกรอก password ในช่อง Administrator password <br>
-![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/12.PNG)<br>
+12. เมื่อได้ password แล้วก็ทำการกรอก password ในช่อง Administrator password
+![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/12.PNG)
 
 13. เลือก Install suggested plugin<br>
 ![](https://github.com/Thikamportn/Assignment-1/blob/master/image_jenkins/install%20jenkins/13.PNG)<br>
