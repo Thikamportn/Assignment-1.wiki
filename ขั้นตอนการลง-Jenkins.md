@@ -8,6 +8,7 @@ http://programminghunter.blogspot.com/2015/10/set-java-home-path-in-window-10.ht
 
 **ติดตั้ง Jenkins (ดาวน์โหลดให้ถูกระบบปฏิบัติการ)** <br>
 1. ไปที่ https://www.jenkins.io/download/ (สำหรับการดาวน์โหลดให้เลือกทางฝั่ง LTS) <br>
+[[image_jenkins/install jenkins/1.png]]
 
 
 
